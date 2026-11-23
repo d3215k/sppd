@@ -26,8 +26,15 @@ class AdminPanelProvider extends PanelProvider
         return $panel
             ->default()
             ->id('admin')
-            ->path('admin')
+            ->path('')
+            ->brandName('SPPD Sekolah')
             ->login()
+            ->sidebarCollapsibleOnDesktop()
+            ->navigationGroups([
+                'Perjalanan Dinas',
+                'Data Referensi',
+                'Pengaturan',
+            ])
             ->colors([
                 'primary' => Color::Amber,
             ])
